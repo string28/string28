@@ -13,11 +13,11 @@ Desenvolvedor focado em ferramentas desktop (Windows/Linux), automação com IA,
 <!-- SUMMARY_TABLE:START -->
 | Métrica | Valor |
 | :--- | :--- |
-| Repositórios públicos autorais | **26** *(30 totais incluindo forks)* |
+| Repositórios públicos autorais | **26** *(31 totais incluindo forks)* |
 | Estrelas recebidas | **14** |
 | Seguidores / Seguindo | **16** / **15** |
-| Linguagem mais usada (em bytes) | **JavaScript** (61.23%) |
-| Linguagens principais recentes | `Python`, `TypeScript`, `C#`, `Dart` |
+| Linguagem mais usada (em bytes) | **JavaScript** (61.22%) |
+| Linguagens principais recentes | `Python`, `C#`, `TypeScript`, `JavaScript` |
 | Última atualização automática | `2026-12-21` |
 <!-- SUMMARY_TABLE:END -->
 
@@ -28,13 +28,13 @@ Desenvolvedor focado em ferramentas desktop (Windows/Linux), automação com IA,
 <!-- LANG_TABLE:START -->
 | # | Linguagem | Participação | Distribuição | Repositórios |
 | :-: | :--- | ---: | :--- | :-: |
-| 1 | **JavaScript** | `61.23%` | `██████████░░░░░░` | 13 |
-| 2 | **Python** | `18.91%` | `███░░░░░░░░░░░░░` | 6 |
-| 3 | **TypeScript** | `11.13%` | `██░░░░░░░░░░░░░░` | 6 |
+| 1 | **JavaScript** | `61.22%` | `██████████░░░░░░` | 14 |
+| 2 | **Python** | `18.89%` | `███░░░░░░░░░░░░░` | 6 |
+| 3 | **TypeScript** | `11.12%` | `██░░░░░░░░░░░░░░` | 6 |
 | 4 | **Dart** | `2.98%` | `█░░░░░░░░░░░░░░░` | 2 |
-| 5 | **CSS** | `1.81%` | `░░░░░░░░░░░░░░░░` | 11 |
-| 6 | **C#** | `1.46%` | `░░░░░░░░░░░░░░░░` | 3 |
-| 7 | **HTML** | `1.19%` | `░░░░░░░░░░░░░░░░` | 12 |
+| 5 | **CSS** | `1.85%` | `░░░░░░░░░░░░░░░░` | 12 |
+| 6 | **C#** | `1.45%` | `░░░░░░░░░░░░░░░░` | 3 |
+| 7 | **HTML** | `1.19%` | `░░░░░░░░░░░░░░░░` | 13 |
 | 8 | **C++** | `0.45%` | `░░░░░░░░░░░░░░░░` | 1 |
 | — | **Outras** *(CMake, Batchfile, PHP, PowerShell, Dockerfile, Java, C, Kotlin, Shell, Makefile)* | `0.84%` | `░░░░░░░░░░░░░░░░` | — |
 <!-- LANG_TABLE:END -->
